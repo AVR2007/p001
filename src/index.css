@@ -1,0 +1,9 @@
+html, body{
+  margin: 10;
+  height: 100%;
+ text-align: center;
+
+}
+#root{
+  height: 100%;
+}
